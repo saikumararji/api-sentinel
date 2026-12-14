@@ -2,6 +2,15 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import {
+  LineChart,
+  Line,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  ResponsiveContainer
+} from "recharts";
+import {
   Activity, AlertTriangle, CheckCircle2, Clock3, Plus, Play,
   Pause, LogOut, RefreshCw, Trash2, X, Server, ShieldCheck,
   Pencil, History, RotateCcw
@@ -340,6 +349,45 @@ function App() {
           <StatCard icon={<AlertTriangle />} label="Down endpoints" value={statValue(["down", "downEndpoints"])} tone="red" />
           <StatCard icon={<Clock3 />} label="Open incidents" value={statValue(["openIncidents"], incidents.filter((i) => i.status === "open").length)} />
         </section>
+
+
+        {Array.isArray(dashboard.recentChecks) && dashboard.recentChecks.length > 0 && (
+          <section className="panel">
+            <div className="panel-heading">
+              <div>
+                <h2>API Response Time</h2>
+                <p className="muted">Recent scheduled check performance.</p>
+              </div>
+            </div>
+
+            <div style={{ width: "100%", height: 280 }}>
+              <ResponsiveContainer width="100%" height="100%">
+                <LineChart
+                  data={dashboard.recentChecks.slice().reverse().map((check) => ({
+                    time: new Date(check.createdAt).toLocaleTimeString([], {
+                      hour: "2-digit",
+                      minute: "2-digit"
+                    }),
+                    responseTime: check.responseTime ?? 0
+                  }))}
+                >
+                  <CartesianGrid strokeDasharray="3 3" />
+                  <XAxis dataKey="time" />
+                  <YAxis />
+                  <Tooltip />
+                  <Line
+                    type="monotone"
+                    dataKey="responseTime"
+                    stroke="#6366f1"
+                    strokeWidth={3}
+                    dot={{ r: 4 }}
+                  />
+                </LineChart>
+              </ResponsiveContainer>
+            </div>
+          </section>
+        )}
+
 
         <section className="panel">
           <div className="panel-heading">
