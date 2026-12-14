@@ -1,4 +1,3 @@
-
 # API Sentinel — API Monitoring & Failure Detection Platform
 
 API Sentinel is a full-stack API monitoring platform that periodically checks registered API endpoints, detects failures, tracks response times, and manages incidents automatically.
@@ -37,6 +36,32 @@ API Sentinel is a full-stack API monitoring platform that periodically checks re
 - Down endpoints
 - Open incidents
 - Recent incident information
+
+## Screenshots
+
+### 1. Main Dashboard and Resolved Incident
+
+![Main dashboard and resolved incident](screenshots/Main%20dashboard%20and%20resolved%20incident.png)
+
+### 2. API Check History
+
+![API check history](screenshots/API%20check%20history.png)
+
+### 3. Adding a Monitored API
+
+![Adding a monitored API](screenshots/Adding%20a%20monitored%20API.png)
+
+### 4. Editing an API Endpoint
+
+![Editing an API endpoint](screenshots/Editing%20an%20API%20endpoint.png)
+
+### 5. Login Interface
+
+![Login interface](screenshots/Login%20interface.png)
+
+### 6. Account Registration
+
+![Account registration](screenshots/Account%20registration.png)
 
 ## Technology Stack
 
@@ -77,6 +102,14 @@ api-sentinel/
 │   ├── package.json
 │   └── index.html
 │
+├── screenshots/
+│   ├── Main dashboard and resolved incident.png
+│   ├── API check history.png
+│   ├── Adding a monitored API.png
+│   ├── Editing an API endpoint.png
+│   ├── Login interface.png
+│   └── Account registration.png
+│
 ├── .gitignore
 └── README.md
 ```
@@ -93,7 +126,7 @@ api-sentinel/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/saikumararji/api-sentinel.git
 cd api-sentinel
 ```
 
@@ -159,6 +192,7 @@ npm test
 ```
 
 Current automated tests cover:
+
 - Health endpoint response.
 - Authentication protection for endpoint access.
 
@@ -196,8 +230,11 @@ This is an internship assessment MVP, not a production-hardened monitoring servi
 
 ## Author
 
-Saikumar Arji
+**Saikumar Arji**
 
-GitHub: https://github.com/saikumararji
+- GitHub: https://github.com/saikumararji
+- LinkedIn: https://www.linkedin.com/in/saikumar-arji-650922220
 
-LinkedIn: https://www.linkedin.com/in/saikumar-arji-650922220
+---
+
+*Built as a Software Developer Internship Assessment Project.*
