@@ -220,6 +220,31 @@ This is an internship assessment MVP, not a production-hardened monitoring servi
 - Health endpoint: Passed
 - Unauthenticated endpoint access: Passed
 
+#### Code0 AI Development Experience
+
+I used the Code0 VS Code extension during development as an AI-assisted engineering tool. I reviewed its suggestions and independently verified the relevant implementation.
+
+### Development Activities
+
+1. **Project Architecture Review**
+   - Used Code0 to understand and review the existing application architecture.
+   - Independently checked the frontend, backend, routes, controllers, and services.
+   - Outcome: Improved understanding of the application's structure and responsibilities.
+
+2. **Automated Test Review**
+   - Used Code0 to review the existing backend test cases and identify testing gaps.
+   - Independently ran the Jest and Supertest test suite.
+   - Outcome: Verified six backend tests passed locally.
+
+3. **SSRF and DNS Rebinding Security Review**
+   - Used Code0 to review URL validation and potential Server-Side Request Forgery (SSRF) risks.
+   - Independently examined the relevant validation and request-handling implementation.
+   - Outcome: Identified additional security considerations, including DNS rebinding, which are documented as remaining limitations.
+
+### AI Usage and Independent Verification
+
+Code0 was used as an assistant for code review, architecture understanding, and security analysis. I reviewed the suggestions, inspected the implementation, and ran the application and tests independently. AI-generated suggestions were not treated as automatically correct.
+
 ## Future Improvements
 
 - Response-time charts and historical analytics
