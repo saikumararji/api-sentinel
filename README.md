@@ -220,7 +220,7 @@ This is an internship assessment MVP, not a production-hardened monitoring servi
 - Health endpoint: Passed
 - Unauthenticated endpoint access: Passed
 
-#### Code0 AI Development Experience
+## Code0 AI Development Experience
 
 I used the Code0 VS Code extension during development as an AI-assisted engineering tool. I reviewed its suggestions and independently verified the relevant implementation.
 
